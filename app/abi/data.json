@@ -1,0 +1,113 @@
+[
+  {
+    "studentName": "Arseni Verzilov",
+    "subject": "matemaatika",
+    "task": "ruutvõrrandid",
+    "testId": "matemaatika - ruutvõrrandid",
+    "score": 18,
+    "percentage": 47,
+    "correctAnswers": 4,
+    "wrongAnswers": 6,
+    "timeSpent": 90,
+    "date": "2026-05-08T11:52:34.375Z",
+    "topicsMistaken": [
+      "Mis teema sellega siis ikkagi on? Kirjelda diskriminanti ja lahendite arvu seost.",
+      "Mis on ruutvõrrand ja milleks seda kasutatakse?",
+      "Mis väärtus võib 'a' olla ruutvõrrandis, ja mis juhtub, kui 'a' on 0?",
+      "Anna näide elulise olukorraga, kus ruutvõrrandit kasutada.",
+      "Muudab rohkem lahendusi võrrand keerulisemaks või lihtsamaks?",
+      "Seleta, mis on ruutvõrrandi 'lahendite leidmine'."
+    ],
+    "aiFeedback": "Lühike kokkuvõte:\nSa vastasid õigesti 4 küsimusele 10, kokku 47%. Teema vajab kordamist enne edasi liikumist.\n\nTugevused:\n• Küsimus 1: Kuidas teada, mitu lahendit ruutvõrrandil on?...\n• Küsimus 3: Kui sul on võrrand x^2 + 4x + 4 = 0, mida ütleb di...\n• Küsimus 9: Mis on kvadraatide summa, kui diskriminant on täps...\n• Küsimus 10: Mis juhtub, kui diskriminant on negatiivne?...\n\nArengukohad:\n• Küsimus 2: Mis teema sellega siis ikkagi on? Kirjelda diskrim...\n• Küsimus 4: Mis on ruutvõrrand ja milleks seda kasutatakse?...\n• Küsimus 5: Mis väärtus võib 'a' olla ruutvõrrandis, ja mis ju...\n• Küsimus 6: Anna näide elulise olukorraga, kus ruutvõrrandit k...\n• Küsimus 7: Muudab rohkem lahendusi võrrand keerulisemaks või ...\n• Küsimus 8: Seleta, mis on ruutvõrrandi 'lahendite leidmine'....\n\nKonkreetne järgmine samm:\nKorda läbi raskemad teemad 15–20 minutit ja tee samas stiilis küsimusi uuesti.\n- Korda läbi küsimused, kus jäi segadus.\n- Soovituslik kordamisaeg: 15-20 minutit.\n- Tee uuesti samas teemas 2–3 ülesannet.\n\nMotiveeriv toon:\nVead näitavad, kuhu järgmisena keskenduda. Sa õpid targemalt, kui kasutad seda tagasisidet oma järgmise õppesessiooni aluseks.\n\nTesti kokkuvõte:\n• Punktid: 18/38 (47%)\n• Aeg: 1 min 30 s\n• Õigeid vastuseid: 4\n• Vigu: 6\n\nSoovitus: alusta uuesti konspekti lugemist ja keskendu enim segadust tekitanud teemadele."
+  },
+  {
+    "studentName": "Õpilane 1",
+    "subject": "matemaatika",
+    "task": "ruutvõrrand",
+    "testId": "matemaatika - ruutvõrrand",
+    "score": 13,
+    "percentage": 37,
+    "correctAnswers": 4,
+    "wrongAnswers": 6,
+    "timeSpent": 62,
+    "date": "2026-05-08T12:04:48.762Z",
+    "topicsMistaken": [
+      "Mis on ruutvõrrandi lahendamise peamine valem ja milleks seda kasutatakse?",
+      "Mis tähendab, kui ruutvõrrandi diskriminant on null?",
+      "Mis peaks olema esimene samm oma arvuti ekraanilt LOEdes?",
+      "Kuidas sa kasutad valemit x = (-b ± √D) / 2a igapäevases elus?",
+      "Millega saab võrrelda ruutvõrrandi lahenduse leidmist elulises kontekstis?",
+      "Milliste stipendiumifilmide puhul kasutaksid sa ruutvõrrandit?"
+    ],
+    "aiFeedback": "Lühike kokkuvõte:\nSa vastasid õigesti 4 küsimusele 10, kokku 37%. Teema vajab kordamist enne edasi liikumist.\n\nTugevused:\n• Küsimus 1: Kuidas sa tead, mitu lahendust ruutvõrrandil on?...\n• Küsimus 3: Mida tähendab, kui diskriminant (D) on negatiivne?...\n• Küsimus 5: Mis on x ruutvõrrandis?...\n• Küsimus 7: Kas on võimalik, et ruutvõrrandil on kolm lahendus...\n\nArengukohad:\n• Küsimus 2: Mis on ruutvõrrandi lahendamise peamine valem ja m...\n• Küsimus 4: Mis tähendab, kui ruutvõrrandi diskriminant on nul...\n• Küsimus 6: Mis peaks olema esimene samm oma arvuti ekraanilt ...\n• Küsimus 8: Kuidas sa kasutad valemit x = (-b ± √D) / 2a igapä...\n• Küsimus 9: Millega saab võrrelda ruutvõrrandi lahenduse leidm...\n• Küsimus 10: Milliste stipendiumifilmide puhul kasutaksid sa ru...\n\nKonkreetne järgmine samm:\nKorda läbi raskemad teemad 15–20 minutit ja tee samas stiilis küsimusi uuesti.\n- Korda läbi küsimused, kus jäi segadus.\n- Soovituslik kordamisaeg: 15-20 minutit.\n- Tee uuesti samas teemas 2–3 ülesannet.\n\nMotiveeriv toon:\nVead näitavad, kuhu järgmisena keskenduda. Sa õpid targemalt, kui kasutad seda tagasisidet oma järgmise õppesessiooni aluseks.\n\nTesti kokkuvõte:\n• Punktid: 13/35 (37%)\n• Aeg: 1 min 2 s\n• Õigeid vastuseid: 4\n• Vigu: 6\n\nSoovitus: alusta uuesti konspekti lugemist ja keskendu enim segadust tekitanud teemadele."
+  },
+  {
+    "studentName": "Õpilane 3",
+    "subject": "matemaatika",
+    "task": "ruutvõrrandid",
+    "testId": "matemaatika - ruutvõrrandid",
+    "score": 9,
+    "percentage": 24,
+    "correctAnswers": 3,
+    "wrongAnswers": 7,
+    "timeSpent": 46,
+    "date": "2026-05-08T14:13:35.783Z",
+    "topicsMistaken": [
+      "Mis on ruutvõrrandi üldkuju?",
+      "Miks on diskriminant vajalik ruutvõrrandite lahendamisel?",
+      "Millal on ruutvõrrandi lahendiks täpselt üks arv?",
+      "Kirjelda, kuidas sa lahendaksid ruutvõrrandi.",
+      "Mis on valem ruutvõrrandi lahendamiseks?",
+      "Kui diskriminant < 0, mida tähendab see lahendite suhtes?",
+      "Miks võiks olla kasulik teada ruutvõrrandeid elus (anna näide)?"
+    ],
+    "aiFeedback": "Lühike kokkuvõte:\nSa vastasid õigesti 3 küsimusele 10, kokku 24%. Teema vajab kordamist enne edasi liikumist.\n\nTugevused:\n• Küsimus 1: Kui ruutvõrrandi diskriminant on positiivne, mida ...\n• Küsimus 9: Kui on antud ruutvõrrand 3x² + 6x + 3 = 0, siis mi...\n• Küsimus 10: Mis näitab, et ruutvõrrandil pole reaalseid lahend...\n\nArengukohad:\n• Küsimus 2: Mis on ruutvõrrandi üldkuju?...\n• Küsimus 3: Miks on diskriminant vajalik ruutvõrrandite lahend...\n• Küsimus 4: Millal on ruutvõrrandi lahendiks täpselt üks arv?...\n• Küsimus 5: Kirjelda, kuidas sa lahendaksid ruutvõrrandi....\n• Küsimus 6: Mis on valem ruutvõrrandi lahendamiseks?...\n• Küsimus 7: Kui diskriminant < 0, mida tähendab see lahendite ...\n• Küsimus 8: Miks võiks olla kasulik teada ruutvõrrandeid elus ...\n\nKonkreetne järgmine samm:\nKorda läbi raskemad teemad 15–20 minutit ja tee samas stiilis küsimusi uuesti.\n- Korda läbi küsimused, kus jäi segadus.\n- Soovituslik kordamisaeg: 15-20 minutit.\n- Tee uuesti samas teemas 2–3 ülesannet.\n\nMotiveeriv toon:\nVead näitavad, kuhu järgmisena keskenduda. Sa õpid targemalt, kui kasutad seda tagasisidet oma järgmise õppesessiooni aluseks.\n\nTesti kokkuvõte:\n• Punktid: 9/38 (24%)\n• Aeg: 0 min 46 s\n• Õigeid vastuseid: 3\n• Vigu: 7\n\nSoovitus: alusta uuesti konspekti lugemist ja keskendu enim segadust tekitanud teemadele."
+  },
+  {
+    "studentName": "Õpilane 4",
+    "subject": "matemaatika",
+    "task": "ruutvõrrandid",
+    "testId": "matemaatika - ruutvõrrandid",
+    "score": 3,
+    "percentage": 9,
+    "correctAnswers": 1,
+    "wrongAnswers": 9,
+    "timeSpent": 54,
+    "date": "2026-05-08T14:41:25.002Z",
+    "topicsMistaken": [
+      "Kui a = 1, b = -3, c = 2, siis mis on ruutvõrrandi ax² + bx + c = 0 lahendid?",
+      "Seleta lühidalt: mis teema sellega siis ikkagi on?",
+      "Mis on diskriminant ja miks see oluline on?",
+      "Kuidas ruutvõrranditest võib kasu olla igapäevaelus?",
+      "Mis juhtub, kui diskriminant on negatiivne?",
+      "Kas kõigil ruutvõrranditel on lahendeid?",
+      "Mis järgneb peale diskriminandi arvutamist?",
+      "Kuidas saab testida, kas lahendus on õige?",
+      "Mis on ruutvõrrandi kuldreegel?"
+    ],
+    "aiFeedback": "Lühike kokkuvõte:\nSa vastasid õigesti 1 küsimusele 10, kokku 9%. Teema vajab kordamist enne edasi liikumist.\n\nTugevused:\n• Küsimus 5: Milline on ruutvõrrandi lahendamise esimene samm?...\n\nArengukohad:\n• Küsimus 1: Kui a = 1, b = -3, c = 2, siis mis on ruutvõrrandi...\n• Küsimus 2: Seleta lühidalt: mis teema sellega siis ikkagi on?...\n• Küsimus 3: Mis on diskriminant ja miks see oluline on?...\n• Küsimus 4: Kuidas ruutvõrranditest võib kasu olla igapäevaelu...\n• Küsimus 6: Mis juhtub, kui diskriminant on negatiivne?...\n• Küsimus 7: Kas kõigil ruutvõrranditel on lahendeid?...\n• Küsimus 8: Mis järgneb peale diskriminandi arvutamist?...\n• Küsimus 9: Kuidas saab testida, kas lahendus on õige?...\n• Küsimus 10: Mis on ruutvõrrandi kuldreegel?...\n\nKonkreetne järgmine samm:\nKorda läbi raskemad teemad 15–20 minutit ja tee samas stiilis küsimusi uuesti.\n- Korda läbi küsimused, kus jäi segadus.\n- Soovituslik kordamisaeg: 15-20 minutit.\n- Tee uuesti samas teemas 2–3 ülesannet.\n\nMotiveeriv toon:\nVead näitavad, kuhu järgmisena keskenduda. Sa õpid targemalt, kui kasutad seda tagasisidet oma järgmise õppesessiooni aluseks.\n\nTesti kokkuvõte:\n• Punktid: 3/33 (9%)\n• Aeg: 0 min 54 s\n• Õigeid vastuseid: 1\n• Vigu: 9\n\nSoovitus: alusta uuesti konspekti lugemist ja keskendu enim segadust tekitanud teemadele."
+  },
+  {
+    "studentName": "Õpilane 5",
+    "subject": "matemaatika",
+    "task": "ruutvõrrandid",
+    "testId": "matemaatika - ruutvõrrandid",
+    "score": 6,
+    "percentage": 15,
+    "correctAnswers": 2,
+    "wrongAnswers": 8,
+    "timeSpent": 552,
+    "date": "2026-05-08T15:14:05.667Z",
+    "topicsMistaken": [
+      "Seleta lühidalt: mis teema sellega siis ikkagi on?",
+      "Mida tähendab, kui diskriminant on suurem kui null?",
+      "Mis tee täpselt diskriminant on ja miks me seda kasutame?",
+      "Kui D = 0, siis mitu lahendit on ruutvõrrandil?",
+      "Kirjelda olukorda, kus diskriminant on nullist väiksem.",
+      "Mida arvutada enne, kui hakkate ruutvõrrandit lahendama?",
+      "Kui a = 1, b = 3 ja c = 2, mis on diskriminant?",
+      "Kuidas võrrandit lahendada, kui diskriminant on suurem kui null?"
+    ],
+    "aiFeedback": "Lühike kokkuvõte:\nSa vastasid õigesti 2 küsimusele 10, kokku 15%. Teema vajab kordamist enne edasi liikumist.\n\nTugevused:\n• Küsimus 1: Mis on ruutvõrrandi üldkuju?...\n• Küsimus 7: Kuidas arvutada diskriminanti?...\n\nArengukohad:\n• Küsimus 2: Seleta lühidalt: mis teema sellega siis ikkagi on?...\n• Küsimus 3: Mida tähendab, kui diskriminant on suurem kui null...\n• Küsimus 4: Mis tee täpselt diskriminant on ja miks me seda ka...\n• Küsimus 5: Kui D = 0, siis mitu lahendit on ruutvõrrandil?...\n• Küsimus 6: Kirjelda olukorda, kus diskriminant on nullist väi...\n• Küsimus 8: Mida arvutada enne, kui hakkate ruutvõrrandit lahe...\n• Küsimus 9: Kui a = 1, b = 3 ja c = 2, mis on diskriminant?...\n• Küsimus 10: Kuidas võrrandit lahendada, kui diskriminant on su...\n\nKonkreetne järgmine samm:\nKorda läbi raskemad teemad 15–20 minutit ja tee samas stiilis küsimusi uuesti.\n- Korda läbi küsimused, kus jäi segadus.\n- Soovituslik kordamisaeg: 15-20 minutit.\n- Tee uuesti samas teemas 2–3 ülesannet.\n\nMotiveeriv toon:\nVead näitavad, kuhu järgmisena keskenduda. Sa õpid targemalt, kui kasutad seda tagasisidet oma järgmise õppesessiooni aluseks.\n\nTesti kokkuvõte:\n• Punktid: 6/40 (15%)\n• Aeg: 9 min 12 s\n• Õigeid vastuseid: 2\n• Vigu: 8\n\nSoovitus: alusta uuesti konspekti lugemist ja keskendu enim segadust tekitanud teemadele."
+  }
+]
